@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punjab Disaster Hazards 2026</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .low { background-color: #d4edda; } /* Green for 1-3 */
+        .medium { background-color: #fff3cd; } /* Yellow for 4-6 */
+        .high { background-color: #f8d7da; } /* Red for 7-10 */
+        caption {
+            font-size: 1.1em;
+            padding: 10px;
+            background-color: #e9ecef;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>Natural Disaster Hazards for Punjab, Pakistan (2026) - Intensity Index (1-10)</caption>
+        <thead>
+            <tr>
+                <th>District</th>
+                <th>Floods</th>
+                <th>Heatwaves</th>
+                <th>Droughts</th>
+                <th>Earthquakes</th>
+                <th>Landslides</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Attock</td><td class="high">7</td><td class="medium">5</td><td class="low">3</td><td class="medium">6</td><td class="medium">6</td></tr>
+            <tr><td>Bahawalnagar</td><td class="medium">6</td><td class="high">8</td><td class="high">8</td><td class="low">2</td><td class="low">1</td></tr>
+            <tr><td>Bahawalpur</td><td class="high">8</td><td class="high">9</td><td class="high">8</td><td class="low">2</td><td class="low">1</td></tr>
+            <tr><td>Bhakkar</td><td class="medium">6</td><td class="high">7</td><td class="high">7</td><td class="low">3</td><td class="low">1</td></tr>
+            <tr><td>Chakwal</td><td class="medium">6</td><td class="medium">5</td><td class="medium">4</td><td class="medium">6</td><td class="high">7</td></tr>
+            <tr><td>Chiniot</td><td class="medium">5</td><td class="medium">6</td><td class="medium">5</td><td class="low">3</td><td class="low">1</td></tr>
+            <tr><td>Dera Ghazi Khan</td><td class="high">9</td><td class="high">9</td><td class="high">8</td><td class="low">2</td><td class="low">2</td></tr>
+            <tr><td>Faisalabad</td><td class="low">3</td><td class="high">7</td><td class="medium">5</td><td class="low">3</td><td class="low">1</td></tr>
+            <tr><td>Gujranwala</td><td class="medium">4</td><td class="medium">6</td><td class="medium">4</td><td class="low">3</td><td class="low">1</td></tr>
+            <tr><td>Gujrat</td><td class="medium">5</td><td class="medium">6</td><td class="medium">4</td><td class="medium">4</td><td class="low">2</td></tr>
+            <tr><td>Hafizabad</td><td class="high">8</td><td class="medium">6</td><td class="medium">4</td><td class="low">3</td><td class="low">1</td></tr>
+            <tr><td>Jhang</td><td class="medium">6</td><td class="high">7</td><td class="medium">6</td><td class="low">3</td><td class="low">1</td></tr>
+            <tr><td>Jhelum</td><td class="high">7</td><td class="medium">5</td><td class="low">3</td><td class="medium">6</td><td class="high">7</td></tr>
+            <tr><td>Kasur</td><td class="medium">6</td><td class="high">7</td><td class="medium">5</td><td class="low">3</td><td class="low">1</td></tr>
+            <tr><td>Khanewal</td><td class="medium">5</td><td class="high">8</td><td class="medium">6</td><td class="low">2</td><td class="low">1</td></tr>
+            <tr><td>Khushab</td><td class="medium">5</td><td class="medium">6</td><td class="medium">6</td><td class="medium">4</td><td class="low">2</td></tr>
+            <tr><td>Lahore</td><td class="low">3</td><td class="high">7</td><td class="medium">4</td><td class="low">3</td><td class="low">1</td></tr>
+            <tr><td>Layyah</td><td class="high">8</td><td class="high">8</td><td class="high">7</td><td class="low">2</td><td class="low">1</td></tr>
+            <tr><td>Lodhran</td><td class="high">7</td><td class="high">9</td><td class="high">7</td><td class="low">2</td><td class="low">1</td></tr>
+            <tr><td>Mandi Bahauddin</td><td class="medium">5</td><td class="medium">6</td><td class="medium">4</td><td class="medium">4</td><td class="low">2</td></tr>
+            <tr><td>Mianwali</td><td class="medium">5</td><td class="medium">6</td><td class="medium">6</td><td class="medium">4</td><td class="low">2</td></tr>
+            <tr><td>Multan</td><td class="high">9</td><td class="high">9</td><td class="high">8</td><td class="low">2</td><td class="low">1</td></tr>
+            <tr><td>Muzaffargarh</td><td class="high">9</td><td class="high">9</td><td class="high">7</td><td class="low">2</td><td class="low">1</td></tr>
+            <tr><td>Narowal</td><td class="medium">4</td><td class="medium">6</td><td class="medium">4</td><td class="low">3</td><td class="low">1</td></tr>
+            <tr><td>Nankana Sahib</td><td class="low">3</td><td class="high">7</td><td class="medium">4</td><td class="low">3</td><td class="low">1</td></tr>
+            <tr><td>Okara</td><td class="medium">4</td><td class="high">7</td><td class="medium">5</td><td class="low">3</td><td class="low">1</td></tr>
+            <tr><td>Pakpattan</td><td class="medium">5</td><td class="high">7</td><td class="medium">
